@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitZone Gym</title>
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>FitZone Gym</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Unleash Your Beast!</h2>
+      <p>Fun, Energy & Results at FitZone Gym</p>
+      <button class="btn" onclick="scrollToJoin()">Join Now</button>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h3>About FitZone</h3>
+    <p>
+      At <strong>FitZone</strong>, we believe workouts should be fun, challenging, and inspiring.
+      Our trainers bring energy, our space is vibrant, and our community is unstoppable!
+    </p>
+  </section>
+
+  <section class="section" id="programs">
+    <h3>Our Programs</h3>
+    <div class="features">
+      <div class="feature-box">💪 Strength Training</div>
+      <div class="feature-box">🔥 High-Intensity HIIT</div>
+      <div class="feature-box">🧘 Yoga & Flexibility</div>
+      <div class="feature-box">🥊 Boxing & Cardio</div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <h3>Join the Fun!</h3>
+    <div class="form-container">
+      <form onsubmit="return joinForm(event)">
+        <input type="text" placeholder="Your Name" required /><br />
+        <input type="email" placeholder="Your Email" required /><br />
+        <select required>
+          <option value="">Choose Membership</option>
+          <option>Monthly</option>
+          <option>Quarterly</option>
+          <option>Annual</option>
+        </select>
+        <br />
+        <button class="btn" type="submit">Let's Go!</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>📍 123 Fitness Lane, Muscle City</p>
+    <p>📞 Call us: 123-456-7890 | ✉️ info@fitzone.com</p>
+    <p>© 2025 FitZone Gym</p>
+  </footer>
+
+  <script>
+    function scrollToJoin() {
+      document.getElementById("join").scrollIntoView({ behavior: "smooth" });
+    }
+    function joinForm(event) {
+      event.preventDefault();
+      alert("🎉 Welcome to the FitZone family! Let's crush those goals!");
+      return false;
+    }
+  </script>
+
+  <script type="module">
+    import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+    createChat({
+      webhookUrl:
+        "http://localhost:5678/webhook/f0a8b38e-ea8e-407d-92ca-4325be8fed07/chat",
+    });
+  </script>
+</body>
+</html>
